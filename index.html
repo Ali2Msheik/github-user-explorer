@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Explorer</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="search-section">
+        <h1>Welcome back &#128513;</h1>
+        <label for="search-bar">GitHub Username:</label><br />
+        <input
+          id="search-bar"
+          type="text"
+          placeholder="Enter the GitHub username"
+          required
+        />
+        <button id="search-btn">Search</button>
+      </div>
+      <div id="loading" class="loading">Loading...</div>
+      <div id="error" class="error"></div>
+      <div id="profile" class="profile-section"></div>
+      <div id="repos" class="repos-section"></div>
+    </div>
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
